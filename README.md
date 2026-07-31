@@ -1,1 +1,1 @@
-# pop-os-noob-journey
+# Pop!_OS_Noob_Journey
